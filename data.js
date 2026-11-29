@@ -1,6 +1,6 @@
 window.SITE_DATA = {
-  "generatedAt": "2026-11-29 18:01:16",
-  "total": 582,
+  "generatedAt": "2026-11-30 07:56:18",
+  "total": 583,
   "categories": [
     {
       "key": "panqian",
@@ -3321,9 +3321,16 @@ window.SITE_DATA = {
       "time": "08:00",
       "icon": "🌐",
       "color": "#7c5cff",
-      "count": 115,
-      "latest": "20261129",
+      "count": 116,
+      "latest": "20261130",
       "reports": [
+        {
+          "date": "20261130",
+          "dateLabel": "2026-11-30（周一）",
+          "file": "reports/global/global_20261130.html",
+          "title": "全球资本市场热点日报 · 2026年11月30日（周一）",
+          "size": 32079
+        },
         {
           "date": "20261129",
           "dateLabel": "2026-11-29（周日）",
