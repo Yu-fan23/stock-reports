@@ -1,6 +1,6 @@
 window.SITE_DATA = {
-  "generatedAt": "2026-11-30 07:56:18",
-  "total": 583,
+  "generatedAt": "2026-11-30 16:51:12",
+  "total": 584,
   "categories": [
     {
       "key": "panqian",
@@ -2491,9 +2491,16 @@ window.SITE_DATA = {
       "time": "16:30",
       "icon": "🚀",
       "color": "#ff6b35",
-      "count": 117,
-      "latest": "20261129",
+      "count": 118,
+      "latest": "20261130",
       "reports": [
+        {
+          "date": "20261130",
+          "dateLabel": "2026-11-30（周一）",
+          "file": "reports/limitup/limitup_20261130.html",
+          "title": "涨停梯队复盘 · 2026-11-30（周一 · 放量普涨/华为算力+机器人双主线）",
+          "size": 114127
+        },
         {
           "date": "20261129",
           "dateLabel": "2026-11-29（周日）",
