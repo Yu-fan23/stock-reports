@@ -1,6 +1,6 @@
 window.SITE_DATA = {
-  "generatedAt": "2026-12-06 16:51:21",
-  "total": 591,
+  "generatedAt": "2026-12-07 16:51:35",
+  "total": 592,
   "categories": [
     {
       "key": "panqian",
@@ -2491,9 +2491,16 @@ window.SITE_DATA = {
       "time": "16:30",
       "icon": "🚀",
       "color": "#ff6b35",
-      "count": 124,
-      "latest": "20261206",
+      "count": 125,
+      "latest": "20261207",
       "reports": [
+        {
+          "date": "20261207",
+          "dateLabel": "2026-12-07（周一）",
+          "file": "reports/limitup/limitup_20261207.html",
+          "title": "涨停梯队复盘 2026-12-07",
+          "size": 55668
+        },
         {
           "date": "20261206",
           "dateLabel": "2026-12-06（周日）",
